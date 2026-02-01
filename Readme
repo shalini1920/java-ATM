@@ -1,0 +1,106 @@
+🏧 ATM Simulation System in Java
+📌 Project Overview
+
+This project is a console-based ATM Simulation System built using Core Java.
+It simulates real-world ATM operations such as authentication, banking transactions, and persistent data storage using files.
+
+The goal of this project was to strengthen my understanding of Java fundamentals, Object-Oriented Programming, and file handling.
+
+🚀 Features
+
+🔐 Multi-user login using Account Number & PIN
+
+💰 Balance inquiry
+
+➕ Deposit money
+
+➖ Withdraw money
+
+🚫 Withdrawal limit per transaction
+
+🔄 Change PIN
+
+🧾 Transaction history
+
+💾 File-based data storage (data saved even after program closes)
+
+🧠 Concepts Used
+
+Object-Oriented Programming (OOP)
+
+Classes & Objects
+
+Encapsulation
+
+ArrayList (Collections Framework)
+
+File Handling (BufferedReader & BufferedWriter)
+
+Loops and Conditional Statements
+
+Menu-driven programs
+
+Basic security logic (PIN authentication)
+
+🏗️ Project Structure
+ATM.java        → Main application program
+users.txt       → Stores user account data
+README.md       → Project documentation
+
+📂 User Data Format (users.txt)
+
+Each line in the file:
+
+AccountNumber,PIN,Balance
+
+
+Example:
+
+1001,1234,5000
+1002,4321,8000
+
+▶️ How to Run the Project
+
+Open terminal in project folder
+
+Compile:
+
+javac ATM.java
+
+
+Run:
+
+java ATM
+
+🔐 Sample Login Credentials
+Account Number	PIN
+1001	1234
+1002	4321
+💼 Learning Outcomes
+
+Through this project, I learned how real systems manage:
+
+User authentication
+
+Transaction processing
+
+Persistent storage using files
+
+Secure PIN handling
+
+Structured program design
+
+📈 Future Improvements
+
+Limit login attempts
+
+Account creation feature
+
+Store transaction history in file
+
+GUI version using Java Swing
+
+👩‍💻 Author
+
+Shalini J
+Java Learner | Aspiring Software Developer | devops engineer
